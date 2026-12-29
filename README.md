@@ -1,7 +1,9 @@
-<img src="https://raw.githubusercontent.com/kha7iq/kha7iq/main/assets/banner.png" alt="Introduction Banner.." style="text-align: center; margin-bottom: 30px;" />
+<img src="banner.png" alt="Basma Mahmoud - Developer Banner" width="100%"/>
 
--   :video_game: I am working as **Principle DevOps Engineer**
--   :monocle_face: Interested in everything **Cloud Native**
--   :seedling: Currently learning **Golang**
--   :heart: Open Source Software
--   :penguin: **Linux** ... it does infinite loops in 5 seconds..
+- :woman_student: I am a **Computer Science student at SVNU**.
+- :iphone: I am a **Flutter Developer**.
+- :computer: I am passionate about **Web Development**.
+- :snake: I work with **Python and C++**.
+- :robot: I work with **Arduino and Embedded Systems**.
+- :seedling: I am always learning new technologies.
+- :heart: I love turning creative ideas into real-world projects.
